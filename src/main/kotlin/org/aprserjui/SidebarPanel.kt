@@ -16,8 +16,7 @@ import androidx.compose.ui.unit.sp
  Surface(modifier) {
   Column(Modifier.fillMaxSize().padding(16.dp)) {
    Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically) {
-    Text(title,fontSize=18.sp,fontWeight=FontWeight.Bold,color=MaterialTheme.colors.primary)
-    Spacer(Modifier.weight(1f))
+    Text(title,Modifier.weight(1f),fontSize=18.sp,fontWeight=FontWeight.Bold,color=MaterialTheme.colors.primary)
     headerActions()
     RibbonCommand(closeLabel,action=onClose)
    }
