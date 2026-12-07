@@ -22,7 +22,7 @@ private val muted:Color @Composable get() = if(MaterialTheme.colors.isLight) Col
   Surface(color=Color(0xFF263740),contentColor=Color.White,elevation=8.dp,shape=RoundedCornerShape(6.dp)) {
    Text(text,Modifier.widthIn(max=380.dp).padding(12.dp),fontSize=13.sp)
   }
- },content=content)
+ }) {content()}
 }
 
 @Composable fun RibbonTab(label:String,selected:Boolean,onClick:()->Unit) {
