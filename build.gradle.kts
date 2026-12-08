@@ -4,7 +4,7 @@ plugins {
  id("org.jetbrains.compose")
 }
 group = "org.aprsfoundation.community"
-version = "0.1.0"
+version = "0.2.0"
 repositories { google(); mavenCentral() }
 kotlin { jvmToolchain(25) }
-dependencies { implementation(compose.desktop.common) }
+dependencies { implementation("org.jetbrains.compose.desktop:desktop:1.12.1"); testImplementation(kotlin("test-junit")) }

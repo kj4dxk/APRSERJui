@@ -3,9 +3,10 @@
 Shared Compose Desktop presentation components for APRSERJ64 and APRSERJX.
 Android and iOS do not depend on this module. The APRS decoder/core has no UI dependency.
 
-The first extraction owns ribbon tabs, the command strip, command groups/buttons,
-right-side panel frames and scrollable forms. Applications supply labels, actions,
-content and their Material theme. Settings, packet processing, map engines, OS theme
+Version 0.2.0 owns ribbon tabs, the command strip, command groups/buttons,
+right-side panel frames and exclusive panel state, scrollable forms, information
+and update ribbons, help/settings controls, choice menus and the desktop color palette.
+Applications supply values, actions, content, theme preferences and OS theme state. Settings, packet processing, map engines, OS theme
 queries, serial/Bluetooth access, filesystem locations and updater execution remain
 in the applications or APRS core as appropriate. No service endpoints or user data
 belong here.
